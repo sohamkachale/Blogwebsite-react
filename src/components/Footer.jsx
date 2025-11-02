@@ -33,7 +33,7 @@ export default function Footer() {
         </div>
       </div>
       <div className="border-t border-gray-800 pt-8 text-center text-sm">
-        © {currentYear} ReactBlog. Built with ❤️ using React + Tailwind CSS
+        © {currentYear} ReactBlog.
       </div>
     </footer>
   );
