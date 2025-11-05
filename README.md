@@ -60,19 +60,20 @@ date: string
 
 ## File Structure
 src/
-├── App.jsx # Main app component with routing logic
+├── App.jsx               # Main app component with routing logic
 ├── components/
-│ ├── Navbar.jsx # Navigation bar with responsive menu
-│ ├── BlogCard.jsx # Reusable blog card component
-│ └── Footer.jsx # Site footer
+│   ├── Navbar.jsx        # Navigation bar with responsive menu
+│   ├── BlogCard.jsx      # Reusable blog card component
+│   └── Footer.jsx        # Site footer
 ├── pages/
-│ ├── Home.jsx # Homepage with search and blog grid
-│ ├── BlogDetails.jsx # Individual blog post view
-│ ├── About.jsx # About page
-│ ├── Contact.jsx # Contact form page
-│ └── CreateBlog.jsx # Blog creation form
+│   ├── Home.jsx          # Homepage with search and blog grid
+│   ├── BlogDetails.jsx   # Individual blog post view
+│   ├── About.jsx         # About page
+│   ├── Contact.jsx       # Contact form page
+│   └── CreateBlog.jsx    # Blog creation form
 └── data/
-└── blogData.js # Initial blog posts data
+    └── blogData.js       # Initial blog posts data
+
 
 ## Key Features Details
 
